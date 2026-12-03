@@ -1,0 +1,130 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  color: #173042;
+  background: #f3f6f8;
+}
+
+header {
+  padding: 1rem 1.5rem;
+  color: white;
+  background: #12364b;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0;
+  list-style: none;
+}
+
+nav a {
+  color: white;
+}
+
+nav a[aria-current="page"] {
+  font-weight: bold;
+  color: #a6e4d4;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+  .tabela-scroll {
+  overflow-x: auto;
+}
+}
+
+form {
+  max-width: 760px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+form > div {
+  display: grid;
+  gap: 0.25rem;
+  margin-bottom: 0.75rem;
+}
+
+input, select, button {
+  padding: 0.5rem;
+  font: inherit;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th, td {
+  padding: 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid #d6e0e6;
+}
+
+form > button {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+@media (max-width: 600px) {
+  form {
+    grid-template-columns: 1fr;
+  }
+}
+
+main > section {
+  padding: clamp(1rem, 3vw, 2rem);
+  background: white;
+  border: 1px solid #d6e0e6;
+  border-radius: 1rem;
+}
+
+main h2 {
+  margin-top: 0;
+}
+
+input, select {
+  border: 1px solid #8196a3;
+  border-radius: 0.5rem;
+}
+
+form > button {
+  padding: 0.65rem 1.25rem;
+  background: #155775;
+  color: white;
+  border: 0;
+  border-radius: 0.5rem;
+  cursor: pointer;
+}
+
+thead th {
+  background: #eaf1f5;
+}
+
+.grade-vagas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+  gap: 0.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.grade-vagas li {
+  padding: 0.9rem;
+  border: 1px solid #b4d8c4;
+  border-radius: 0.65rem;
+  background: #eaf6ee;
+  color: #20533b;
+  text-align: center;
+  font-weight: 600;
+}
